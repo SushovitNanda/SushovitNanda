@@ -8,8 +8,6 @@
 
 **AI/ML Research Engineer** specializing in **Multi-Agent Systems**, **Intelligent LLM Routing**, and **AI Security & Red-Teaming**.
 
-> 🔗 **Explore my interactive portfolio website:** [sushovitnanda.github.io/Sushovit_Nanda.github.io/](https://sushovitnanda.github.io/Sushovit_Nanda.github.io/)
-
 ---
 
 ## 💡 About Me
