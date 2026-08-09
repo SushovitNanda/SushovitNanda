@@ -30,61 +30,6 @@ I tend to approach LLMs less as finished, intelligent systems and more as system
 - 📊 **LLM Evaluation & Benchmarking**: LLM-as-a-Judge evaluation pipelines, NF4 quantization, and requirements-quality benchmarking.
 
 ---
-
-## 💼 Experience
-
-### **Research Scientist Intern** · *BizNeuro AI*
-*May 2026 — Present*
-- Sole architect of the composite multi-signal scoring function $S(m)$ for **RouteNeuro**, an intelligent LLM routing system for agentic AI workloads achieving a sub-10ms P99 routing decision SLA.
-- Named inventor on **Indian Patent App. No. 202611070588**; designed a four-class routing signal taxonomy (Semantic, Econometric, Operational, Governance).
-- Formulated a governance penalty mechanism enabling HIPAA/GDPR compliance tiers and PII sensitivity to act as continuously scored, tradeable dimensions rather than binary hard filters.
-- Designed an agentic session-context signal preserving model continuity across multi-turn sessions with rule-based overrides for active tool-call chains.
-
-### **AI/ML Engineer, R&D** · *Innobayt Innovative Solutions LLC*
-*Dec 2025 — Present*
-- Leading R&D of an intelligent **multi-turn AI red-teaming agentic framework** employing LLMs to automate adversarial attack generation, evaluation orchestration, and vulnerability reporting.
-- Architected an asynchronous 2-step hybrid threat detection pipeline in FastAPI (benign prompts detected within 25ms, adversarial prompts classified within 130ms) deployed as a quantized ONNX model on Azure.
-- Validated against 500+ adversarial prompts with Promptfoo, achieving 96%+ detection across all OWASP LLM Top 10 categories.
-- Built an asynchronous egress-detection module for sensitive data leakage backed by an async RAG pipeline on Azure ML Studio & Cosmos DB.
-- 🌐 *Live Platform:* [velyana.com](https://velyana.com/)
-
-### **Master's Thesis** · *IISER Bhopal*
-*Aug 2025 — May 2026*
-- *Improving the Quality of Agile Requirements Using Machine Learning* — Supervised by Dr. Arpit Sharma.
-- Built a curated dataset of 6,170 agile user stories annotated with 6 quality-violation labels; benchmarked 6 open-weight LLMs across 10 prompting strategies (+18% over zero-shot).
-- Designed an automated LLM-as-a-Judge pipeline replacing manual annotation at >80% agreement consistency; applied NF4 quantization cutting GPU memory by 50%.
-
-### **Bachelor's Thesis — SCALAR** · *IISER Bhopal*
-*Jan 2025 — Jun 2025*
-- Semantic clustering & labeling toolkit for crowd-based software requirements.
-- Designed a semantic-embedding + unsupervised clustering pipeline requiring zero labeled data (F1: 0.91), cutting manual analysis effort by 60–75%.
-- Paper in major revisions at *Science of Computer Programming* (Elsevier).
-
-### **Research Intern** · *IIT Bhubaneswar*
-*May 2024 — Aug 2024*
-- Counterfactual reasoning, prompt sensitivity, and quantization in LLMs across zero-shot, few-shot, and chain-of-thought prompting.
-- Fine-tuned LLMs with LoRA/QLoRA and NF4 quantization (50% lower GPU memory, >95% full-precision accuracy retained).
-
-### **Summer Intern** · *IIT Indore*
-*May 2023 — Aug 2023*
-- Theoretical foundations, margin optimization, and dual formulation of Support Vector Machines (SVM) for classification and regression.
-- Implemented ML algorithms and kernel functions in MATLAB using `fitcsvm`.
-
----
-
-## 📜 Patents & Publications
-
-- 📜 **[Patent] System and Method for Intelligent Routing of Inference Requests to Language Models**
-  - *Indian Patent Application No. 202611070588* · Filed Jun 5, 2026
-  - **Sushovit Nanda** · Named inventor and principal architect of the four-class signal taxonomy and composite scoring function $S(m)$.
-
-- 📄 **[Paper] SCALAR: Semantic Clustering and Labeling Based Toolkit for Classification of Crowd-Based Software Requirements**
-  - **Sushovit Nanda**, Arpit Sharma
-  - *Science of Computer Programming* (Elsevier) — Response submitted for Major Revisions.
-  - 🔗 [Read Preprint on SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5588660)
-
----
-
 ## 🛠️ Tech Stack & Skills
 
 | Category | Technologies & Tools |
@@ -118,8 +63,5 @@ I tend to approach LLMs less as finished, intelligent systems and more as system
 
 ## 📬 Connect & Contact
 
-- 🌐 **Portfolio Website:** [sushovitnanda.github.io/Sushovit_Nanda.github.io/](https://sushovitnanda.github.io/Sushovit_Nanda.github.io/)
 - 📧 **Email:** [sushovit21@iiserb.ac.in](mailto:sushovit21@iiserb.ac.in?cc=sushovit.nanda@gmail.com) | [sushovit.nanda@gmail.com](mailto:sushovit.nanda@gmail.com)
 - 💼 **LinkedIn:** [linkedin.com/in/sushovit-nanda](https://www.linkedin.com/in/sushovit-nanda/)
-- 🐙 **GitHub:** [github.com/SushovitNanda](https://github.com/SushovitNanda)
-- 📄 **Resume:** [Download PDF](https://drive.google.com/file/d/1XR6UE-vc4g9l4mXcDLP8bUZ0asBcKCfL/view?usp=sharing)
