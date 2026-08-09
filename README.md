@@ -3,8 +3,6 @@
 [![Website](https://img.shields.io/badge/🌐_Portfolio_Website-sushovitnanda.github.io-E8A33D?style=for-the-badge)](https://sushovitnanda.github.io/Sushovit_Nanda.github.io/)
 [![Resume](https://img.shields.io/badge/📄_Download_Resume-PDF-4FC3D9?style=for-the-badge)](https://drive.google.com/file/d/1XR6UE-vc4g9l4mXcDLP8bUZ0asBcKCfL/view?usp=sharing)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-in%2Fsushovit--nanda-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/sushovit-nanda/)
-[![GitHub](https://img.shields.io/badge/GitHub-SushovitNanda-181717?style=for-the-badge&logo=github)](https://github.com/SushovitNanda)
-[![Email](https://img.shields.io/badge/Email-sushovit21%40iiserb.ac.in-EA4335?style=for-the-badge&logo=gmail)](mailto:sushovit21@iiserb.ac.in?cc=sushovit.nanda@gmail.com)
 
 **AI/ML Research Engineer** specializing in **Multi-Agent Systems**, **Intelligent LLM Routing**, and **AI Security & Red-Teaming**.
 
