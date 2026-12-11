@@ -1,6 +1,6 @@
 # Hi there, I'm Sushovit Nanda 👋
 
-[![Website](https://img.shields.io/badge/🌐_Portfolio_Website-sushovitnanda.github.io-E8A33D?style=for-the-badge)]([https://sushovitnanda.github.io/Sushovit_Nanda.github.io/](https://sushovitnanda.github.io/))
+[![Website](https://img.shields.io/badge/🌐_Portfolio_Website-sushovitnanda.github.io-E8A33D?style=for-the-badge)](https://sushovitnanda.github.io/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-in%2Fsushovit--nanda-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/sushovit-nanda/)
 
 **AI/ML Research Engineer** specializing in **Multi-Agent Systems**, **Intelligent LLM Routing**, and **AI Security & Red-Teaming**.
